@@ -34,6 +34,8 @@ I am a passionate developer from Uganda focused on building scalable web applica
 [![Rank Badge](https://user-badge.committers.top/uganda/DanielMagero.svg)](https://user-badge.committers.top/uganda/DanielMagero)
 [![committers.top badge](https://user-badge.committers.top/uganda_public/DanielMagero.svg)](https://user-badge.committers.top/uganda_public/DanielMagero)
 
+[![committers.top badge](https://user-badge.committers.top/uganda_private/DanielMagero.svg)](https://user-badge.committers.top/uganda_private/DanielMagero)
+
 **World Ranking:**
 
 [![GitHub Commits Badge](https://ghcommits.com/api/badge/DanielMagero.svg)](https://ghcommits.com)
