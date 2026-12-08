@@ -1,5 +1,5 @@
 # Hi 👋, I'm Daniel Magero Mugulo
-### Full-Stack Developer & Machine Learning Enthusiast 🇺🇬
+### Junior Data Scientist & Machine Learning Enthusiast 🇺🇬
 
 I am a passionate developer from Uganda focused on building scalable web applications and extracting value from data. I bridge the gap between robust backend systems and intelligent data-driven insights.
 
